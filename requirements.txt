@@ -1,0 +1,4 @@
+# Only the tray app (vtank_log_guard_tray.py) needs these.
+# The headless vtank_log_guard.py runs on the standard library alone.
+pystray>=0.19
+Pillow>=9
